@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Booking - Book Now</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page-background-video">
+        <video autoplay muted loop playsinline>
+            <source src="v1.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+    </div>
+    <div class="page-overlay"></div>
+    <nav>
+        <div class="nav-container">
+            <h2>WaterBook</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="companies.html">Companies</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header>
+        <h1>Book Your Water Delivery</h1>
+        <p>Easy online booking for fresh water delivery anywhere in the country</p>
+    </header>
+    <main id="booking">
+        <h2>Booking Form</h2>
+        <p>Fill out the form below to schedule your water delivery. We deliver to all 50 states and major territories.</p>
+        <form id="bookingForm">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Delivery Address:</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            <div class="form-group">
+                <label for="city">City:</label>
+                <input type="text" id="city" name="city" required>
+            </div>
+            <div class="form-group">
+                <label for="state">State:</label>
+                <input type="text" id="state" name="state" required>
+            </div>
+            <div class="form-group">
+                <label for="zip">Zip Code:</label>
+                <input type="text" id="zip" name="zip" required>
+            </div>
+            <div class="form-group">
+                <label for="company">Water Company:</label>
+                <select id="company" name="company" required>
+                    <option value="">Select Company</option>
+                    <option value="purewater">Pure Water Co.</option>
+                    <option value="aquafresh">Aqua Fresh</option>
+                    <option value="crystalsprings">Crystal Springs</option>
+                    <option value="bluewave">Blue Wave</option>
+                    <option value="freshflow">Fresh Flow</option>
+                    <option value="pristineaqua">Pristine Aqua</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="type">Water Type:</label>
+                <select id="type" name="type" required>
+                    <option value="">Select Type</option>
+                    <option value="bottled">Bottled Water</option>
+                    <option value="filtered">Filtered Water</option>
+                    <option value="mineral">Mineral Water</option>
+                    <option value="alkaline">Alkaline Water</option>
+                    <option value="distilled">Distilled Water</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="quantity">Quantity (gallons):</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="1000" required>
+            </div>
+            <div class="form-group">
+                <label for="frequency">Delivery Frequency:</label>
+                <select id="frequency" name="frequency" required>
+                    <option value="">Select Frequency</option>
+                    <option value="once">One-time delivery</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="biweekly">Bi-weekly</option>
+                    <option value="monthly">Monthly</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date">Preferred Delivery Date:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+                <label for="time">Preferred Time Slot:</label>
+                <select id="time" name="time">
+                    <option value="">Any time</option>
+                    <option value="morning">Morning (8AM-12PM)</option>
+                    <option value="afternoon">Afternoon (12PM-5PM)</option>
+                    <option value="evening">Evening (5PM-8PM)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="instructions">Special Instructions:</label>
+                <textarea id="instructions" name="instructions" placeholder="Any special delivery instructions..."></textarea>
+            </div>
+            <div class="form-group">
+                <label for="promo">Promo Code (optional):</label>
+                <input type="text" id="promo" name="promo">
+            </div>
+            <button type="submit">Submit Booking</button>
+        </form>
+        <div class="booking-info">
+            <h3>Delivery Information</h3>
+            <ul>
+                <li>Free delivery on orders over $50</li>
+                <li>Standard delivery: 2-3 business days</li>
+                <li>Express delivery available for additional fee</li>
+                <li>Countrywide coverage including rural areas</li>
+                <li>Contactless delivery options available</li>
+            </ul>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Water Booking Service. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
